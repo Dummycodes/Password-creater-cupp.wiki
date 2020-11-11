@@ -1,0 +1,41 @@
+Welcome to the Password-creater-cupp wiki!
+
+Download repository...
+
+
+$   git clone https://github.com/Jeeva-123/Password-creater-cupp.git
+
+
+$   cd Password-creater-cupp
+
+Quick start...
+
+$  ./cupp.py --help
+
+     -h      this menu
+
+     -i      Interactive questions for user password profiling
+
+     -w      Use this option to profile existing dictionary,
+             or WyD.pl output to make some pwnsauce :)
+
+     -l      Download huge wordlists from repository
+
+     -a      Parse default usernames and passwords directly from Alecto DB.
+             Project Alecto uses purified databases of Phenoelit and CIRT which where merged and enhanced.
+
+     -v      Version of the program
+     
+
+then,
+
+
+$      ./cupp.py -i
+
+
+
+
+
+                                                                                               by ;
+                                      
+                                                                                                      Hackers-G.Jeeva,vikram,sakthi vel,......
